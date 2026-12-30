@@ -1,0 +1,27 @@
+{
+  "name": "employee-rest-api-backend",
+  "version": "2.0.0",
+  "description": "Node.js + Express REST API for Employee Management supporting PostgreSQL (default) and MongoDB",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "start:postgres": "node src/server.js --db=postgres",
+    "dev:postgres": "nodemon src/server.js --db=postgres",
+    "start:mongo": "node src/server.js --db=mongodb",
+    "dev:mongo": "nodemon src/server.js --db=mongodb",
+    "seed": "node src/scripts/seed.js",
+    "seed:postgres": "node src/scripts/seed.js --db=postgres",
+    "seed:mongo": "node src/scripts/seed.js --db=mongodb"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
